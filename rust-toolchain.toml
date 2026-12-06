@@ -1,0 +1,6 @@
+# SPDX-License-Identifier: BSD-3-Clause
+
+[toolchain]
+channel = "stable"
+components = ["rustfmt", "clippy"]
+targets = ["x86_64-unknown-uefi", "aarch64-unknown-uefi"]

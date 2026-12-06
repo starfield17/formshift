@@ -1,0 +1,13 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/formshift-common",
+    "crates/uefi-collect",
+    "crates/uefi-apply",
+    "crates/formshift-cli",
+]
+
+[workspace.package]
+edition = "2024"
+license = "BSD-3-Clause"
+version = "0.1.0"

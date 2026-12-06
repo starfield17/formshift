@@ -1,0 +1,17 @@
+[package]
+name = "uefi-collect"
+description = "Read-only UEFI HII, variable, and SMBIOS snapshot collector"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "formshift-collect"
+path = "src/main.rs"
+test = false
+bench = false
+
+[dependencies]
+formshift-common = { path = "../formshift-common" }
+uefi = { version = "0.41.0", features = ["alloc", "global_allocator", "panic_handler"] }
+uefi-raw = "0.17.0"

@@ -1,0 +1,15 @@
+[package]
+name = "formshift-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "formshift"
+path = "src/main.rs"
+
+[dependencies]
+formshift-common = { path = "../formshift-common" }
+clap = { version = "4", features = ["derive"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"

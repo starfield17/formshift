@@ -1,0 +1,18 @@
+[package]
+name = "uefi-apply"
+description = "CAS-verified UEFI variable applier with full original backups"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "formshift-apply"
+path = "src/main.rs"
+test = false
+bench = false
+
+# N4 ← S2, D3. Firmware consumes only the shared binary wire format.
+[dependencies]
+formshift-common = { path = "../formshift-common" }
+uefi = { version = "0.41.0", features = ["alloc", "global_allocator", "panic_handler"] }
+uefi-raw = "0.17.0"
